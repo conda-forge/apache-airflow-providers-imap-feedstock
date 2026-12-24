@@ -1,6 +1,6 @@
 context:
   name: apache-airflow-providers-imap
-  version: "3.13.1"
+  version: "3.13.2"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/apache_airflow_providers_imap-${{ version }}.tar.gz
-  sha256: 3b8ce78fd545afff7d9ae80df175eeef73fa6c68d2fe4e915f9ee19bcde15c0a
+  sha256: 3e829c7ba67db9fae790f48f433aa8de699782494bfe119e60dea70e003ae1b7
 
 build:
   noarch: python
